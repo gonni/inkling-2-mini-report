@@ -11,6 +11,8 @@ Key findings
 3. Handing whole games to an open-ended agent (opencode) was slow, low-quality and hard to monitor.
 4. A hybrid (frontier model designs and judges, Inkling implements units) can cut token cost — if supervision stays small.
 
+Follow-up: [Rebuilding the same game with Qwen4-35B-A3B in one day](https://github.com/gonni/qwen4-35b-a3b-game-report) — development log and mid-course diagnoses (ko/en).
+
 Both pages are generated from one source: `python3 src/build.py` (Python 3, standard library only).
 
 Written 2026-12-05 by gonni; data collection and drafting assisted by Claude.

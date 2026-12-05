@@ -388,6 +388,7 @@ def body():
 <a href="https://www.vals.ai/models/thinkingmachines_inkling-2-mini">Vals AI — Inkling 2 Mini</a> · <a href="https://www.vals.ai/benchmarks/vals_index">Vals Index</a> · <a href="https://artificialanalysis.ai/articles/inkling-2-mini">Artificial Analysis — Inkling 2 Mini</a> · <a href="https://recipes.vllm.ai/thinkingmachines/Inkling-2-Mini">vLLM recipe</a>.</p>
 <p>{L("사용자 인용은 원문이며 맞춤법만 고쳤습니다. 시각은 모두 KST입니다. 「계산」은 기록된 값에서 산술로 얻은 값, 「추정」은 가정이 들어간 값입니다.",
 "Quotes are the owner's own words, translated from Korean. All times are KST. “Derived” means arithmetic on recorded values; “estimate” involves assumptions.")}</p>
+<p><b>{L("후속 기록", "Follow-up")}</b> — {L('같은 게임을 Qwen4-35B-A3B로 처음부터 다시 만든 하루의 개발 과정과 중간 진단: <a href="https://github.com/gonni/qwen4-35b-a3b-game-report">Qwen4-35B-A3B로 게임을 다시 만든 하루</a>', 'The same game rebuilt from scratch with Qwen4-35B-A3B in one day, with mid-course diagnoses: <a href="https://github.com/gonni/qwen4-35b-a3b-game-report/blob/main/README.en.md">Rebuilding a game with Qwen4-35B-A3B in one day</a>')}</p>
 <p>{L('<a href="en.html">English version</a>', '<a href="ko.html">한국어판</a>')}</p></footer>""")
     return "\n".join(o)
 
